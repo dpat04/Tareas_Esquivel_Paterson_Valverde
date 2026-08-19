@@ -1,5 +1,5 @@
-import math
+
 
 def saludo():
-    mensaje="Hola"
+    mensaje = "Hola"
     print(mensaje)
